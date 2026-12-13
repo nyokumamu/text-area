@@ -1,34 +1,36 @@
 <!DOCTYPE html>
 <html lang="ja">
   <head>
-    <!-- Required meta tags -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2797831567088781" crossorigin="anonymous"></script>
-
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <meta name="referrer" content="no-referrer">
+    <link rel="stylesheet" href="/vendor/bootstrap-4.3.1.min.css">
+    <link rel="stylesheet" href="/style.css">
     <title>TextArea</title>
   </head>
-
-
   <body>
     <div class="container">
       <div class="row">
-        <a href="/">
-        <img src="../logo.png" class="rounded" width="200">
-        </a>
+        <a id="home" href="/"><img src="/logo.png" class="rounded" width="200" alt="TextArea"></a>
       </div>
       <div class="row">
         <div class="input-group">
-          <textarea name="memo" class="form-control" aria-label="TextArea" rows="20"></textarea>
+          <textarea id="memo" name="memo" class="form-control" aria-label="TextArea" rows="20" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
         </div>
+      </div>
+      <div class="row my-2 align-items-center">
+        <button id="speech-toggle" class="btn btn-outline-danger" disabled>🎤 文字起こし: 確認中…</button>
+        <small id="speech-interim" class="text-muted ml-3"></small>
+      </div>
+      <div class="row">
+        <small id="speech-status" class="text-muted mb-2"></small>
       </div>
       <div class="row">
         <div class="col-md-6">
           <div class="form-group">
-            <input type="text" class="form-control" id="filename" placeholder="ファイル名">
-            <a href="#" id="download" class="btn btn-info" data-toggle="tooltip" download="memo.txt">ローカルに保存</a>
+            <input type="text" class="form-control" id="filename" placeholder="ファイル名" autocomplete="off" spellcheck="false">
+            <a href="#" id="download" class="btn btn-info" download="memo.txt">ローカルに保存</a>
+            <small id="download-msg" class="text-success ml-2"></small>
           </div>
         </div>
         <div class="col">
@@ -38,17 +40,7 @@
         </div>
       </div>
     </div>
-
-
-    <!-- Optional JavaScript -->
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/lz-string/libs/lz-string.min.js"></script>
-
-    <!-- index.js -->
-    <script src="../index.js" charset="utf-8"></script>
+    <script src="/vendor/lz-string.min.js"></script>
+    <script src="/index.js"></script>
   </body>
 </html>
-
